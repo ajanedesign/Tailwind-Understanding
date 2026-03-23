@@ -25,10 +25,11 @@
 
 /* ── SIZING ── */
 
-.w-fit         { width: fit-content; }
+.w-fit         { width: fit-content; } /* fit content width */  
 .w-80          { width: 20rem; }             /* 320px */
 .min-h-screen  { min-height: 100vh; }
 .min-h-\[380px\] { min-height: 380px; }     /* custom value via square brackets */
+.w-fill        { width: 100%; }         /* fill width */
 
 
 /* ── SPACING (margin & padding) ── */
@@ -39,7 +40,8 @@
 .px-4          { padding-left: 1rem; padding-right: 1rem; }    /* 16px horizontal */
 .px-6          { padding-left: 1.5rem; padding-right: 1.5rem; } /* 24px horizontal */
 .py-2          { padding-top: 0.5rem; padding-bottom: 0.5rem; } /* 8px vertical */
-.py-3\.5       { padding-top: 0.875rem; padding-bottom: 0.875rem; } /* 14px vertical */
+.py-3\.5       { padding-top: 0.875rem; padding-bottom: 0.875rem; }
+.py-6          { padding-top: 1.5rem; padding-bottom: 1.5rem; }  /* 24px vertical */
 .mb-2          { margin-bottom: 0.5rem; }    /* 8px */
 .mb-8          { margin-bottom: 2rem; }      /* 32px */
 .my-4          { margin-top: 1rem; margin-bottom: 1rem; } /* 16px vertical */
