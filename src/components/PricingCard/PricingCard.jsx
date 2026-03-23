@@ -1,6 +1,7 @@
 // PricingCard.jsx — Reusable pricing card component.
 // Props: title, priceAmount, pricePeriod, includesText, features[], buttonText, buttonVariant
 
+import '@src/tailwind-reference.css';
 import Button from '../Button/Button';
 
 function PricingCard({ title, priceAmount, pricePeriod, includesText, features, buttonText, buttonVariant }) {
