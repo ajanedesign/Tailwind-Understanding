@@ -18,6 +18,11 @@ export default defineConfig({
     tailwindcss(),   // Scans your JSX for Tailwind classes and builds only the CSS you actually use
   ],
   root: 'src',
+  // Put production output at repo root `dist/`, not `src/dist/`, so it is not mistaken for app source or opened instead of the dev server.
+  build: {
+    outDir: path.resolve(__dirname, 'dist'),
+    emptyOutDir: true,
+  },
   resolve: {
     alias: {
       // Lets imports like `@src/tailwind-reference.css` resolve to `src/...` from repo root
